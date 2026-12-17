@@ -16,6 +16,6 @@ View your app in AI Studio: https://ai.studio/apps/d22a0777-885f-41d1-a4af-45c96
 1. Open Android Studio
 2. Select **Open** and choose the directory containing this project
 3. Allow Android Studio to fix any incompatibilities as it imports the project.
-4. Copy `.env.example` to `.env` only if you enable a Gemini-backed feature; leave `GEMINI_API_KEY` empty for the offline BLE/test bench app.
+4. Copy `.env.example` to `.env` only if you enable a Gemini-backed feature. Keep the value as `""` for the offline BLE/test bench app; if you add Gemini integration, set it to a quoted key, such as `GEMINI_API_KEY="your-key"`.
 5. Run the app on an emulator or physical device.
 6. If you have already published your app in AI Studio, please [request upload key reset](https://support.google.com/googleplay/android-developer/answer/9842756#zippy=%2Crequest-an-upload-key-reset) in Google Play Console.
