@@ -1,0 +1,6 @@
+{
+  "name": "SayaçKontrol",
+  "description": "High-contrast bilingual (Arabic/Turkish) BLE smart electricity meter control and Turkish 3-tariff monitor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
